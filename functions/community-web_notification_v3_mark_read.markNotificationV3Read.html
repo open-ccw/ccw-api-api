@@ -14,23 +14,34 @@
 <section class="tsd-panel">
 <ul class="tsd-signatures">
 <li class="">
-<div class="tsd-signature tsd-anchor-link" id="marknotificationv3read"><span class="tsd-kind-call-signature">markNotificationV3Read</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">group</span><span class="tsd-signature-symbol">:</span> <a href="../types/community-web_notification_v3_mark_read.NotificationV3MarkReadGroup.html" class="tsd-signature-type tsd-kind-type-alias">NotificationV3MarkReadGroup</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">readToken</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/community-web_notification_v3_mark_read.Res.html" class="tsd-signature-type tsd-kind-type-alias">Res</a><span class="tsd-signature-symbol">&gt;</span><a href="#marknotificationv3read" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-signature tsd-anchor-link" id="marknotificationv3read"><span class="tsd-kind-call-signature">markNotificationV3Read</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">group</span><span class="tsd-signature-symbol">:</span> <a href="../types/community-web_notification_v3_mark_read.NotificationV3MarkReadGroup.html" class="tsd-signature-type tsd-kind-type-alias">NotificationV3MarkReadGroup</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">readToken</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">ids</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">filter</span><span class="tsd-signature-symbol">?:</span> <a href="../types/community-web_notification_v3_page.NotificationV3Filter.html" class="tsd-signature-type tsd-kind-type-alias">NotificationV3Filter</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/community-web_notification_v3_mark_read.Res.html" class="tsd-signature-type tsd-kind-type-alias">Res</a><span class="tsd-signature-symbol">&gt;</span><a href="#marknotificationv3read" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <div class="tsd-comment tsd-typography"><p>标记 v3 消息为已读</p>
+<p>两种用法：</p>
+<ul>
+<li>全标：group=&quot;ALL&quot;，省略 ids</li>
+<li>只标特定：group=具体分组，传 ids，filter=&quot;ALL&quot;</li>
+</ul>
 </div>
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">group</span>: <a href="../types/community-web_notification_v3_mark_read.NotificationV3MarkReadGroup.html" class="tsd-signature-type tsd-kind-type-alias">NotificationV3MarkReadGroup</a></span>
-<div class="tsd-comment tsd-typography"><p>消息分组，&quot;ALL&quot; 表示全部</p>
+<div class="tsd-comment tsd-typography"><p>全标传 &quot;ALL&quot;，只标特定传具体分组</p>
 </div></li>
 <li><span><span class="tsd-kind-parameter">readToken</span>: <span class="tsd-signature-type">string</span></span>
 <div class="tsd-comment tsd-typography"><p>已读令牌</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">ids</span>: <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></span>
+<div class="tsd-comment tsd-typography"><p>只标特定时传消息 id，全标时省略</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">filter</span>: <a href="../types/community-web_notification_v3_page.NotificationV3Filter.html" class="tsd-signature-type tsd-kind-type-alias">NotificationV3Filter</a><span class="tsd-signature-symbol"> = &quot;ALL&quot;</span></span>
+<div class="tsd-comment tsd-typography"><p>只标特定时传 &quot;ALL&quot;，全标时不发送</p>
 </div></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/community-web_notification_v3_mark_read.Res.html" class="tsd-signature-type tsd-kind-type-alias">Res</a><span class="tsd-signature-symbol">&gt;</span></h4><p>标记结果</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/open-ccw/ccw-api-api/blob/f80519cfedba2326b727eac1fa44e308769610b3/src/community-web/notification/v3/mark_read.ts#L33">src/community-web/notification/v3/mark_read.ts:33</a></li></ul></aside></div></li></ul></section></div>
+<li>Defined in <a href="https://github.com/open-ccw/ccw-api-api/blob/049304565171cceaa8cef36bcd3cfb2d7bcad270/src/community-web/notification/v3/mark_read.ts#L49">src/community-web/notification/v3/mark_read.ts:49</a></li></ul></aside></div></li></ul></section></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
